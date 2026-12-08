@@ -12873,11 +12873,11 @@
     "id": 3956258557,
     "name": "酷我音乐",
     "package": "cn.kuwo.wearplayer",
-    "_rawCode": 247,
-    "version": "2.4.7",
-    "code": 247,
-    "minSdk": 19,
-    "size": "10.53 MB",
+    "_rawCode": 243,
+    "version": "2.4.3",
+    "code": 243,
+    "minSdk": 26,
+    "size": "9.24 MB",
     "icon": "assets/images/kuwoyinle/kuwoyinle_icon.webp",
     "screenshots": [
       "assets/images/kuwoyinle/kuwoyinle_1.webp",
@@ -12898,18 +12898,42 @@
       "yinyue",
       "gequ"
     ],
+    "downloadUrl": "https://dl.wearstore.top/APK/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%902.4.3(Android8%2B).apk",
+    "developer": "北京酷我科技有限公司",
+    "historyVersion": []
+  },
+  {
+    "id": 2139290532,
+    "name": "酷我音乐儿童版",
+    "package": "cn.kuwo.wearplayer",
+    "_rawCode": 247,
+    "version": "2.4.7",
+    "code": 247,
+    "minSdk": 19,
+    "size": "10.53 MB",
+    "icon": "assets/images/kuwoyinleertongban/kuwoyinleertongban_icon.webp",
+    "screenshots": [
+      "assets/images/kuwoyinleertongban/kuwoyinleertongban_1.webp",
+      "assets/images/kuwoyinleertongban/kuwoyinleertongban_2.webp",
+      "assets/images/kuwoyinleertongban/kuwoyinleertongban_3.webp"
+    ],
+    "addedTime": 1796741160218,
+    "updateTime": "2026-12-08",
+    "description": "海量正版音乐、小说、相声任你听。\n\n酷我音乐官方手表应用，依托腾讯音乐海量曲库，提供飙升榜、新歌榜等精选歌单，畅听正版音乐、小说与相声等内容。",
+    "category": "影音娱乐",
+    "keywords": [
+      "听歌",
+      "音乐播放器",
+      "精选歌单",
+      "海量曲库",
+      "小说相声",
+      "kuwo",
+      "yinyue",
+      "gequ"
+    ],
     "downloadUrl": "https://dl.wearstore.top/APK/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%902.4.7(Android4.4%2B).apk",
     "developer": "北京酷我科技有限公司",
-    "historyVersion": [
-      {
-        "_rawCode": 243,
-        "version": "2.4.3",
-        "code": 243,
-        "minSdk": 26,
-        "size": "9.24 MB",
-        "downloadUrl": "https://dl.wearstore.top/APK/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%902.4.3(Android8%2B).apk"
-      }
-    ]
+    "historyVersion": []
   },
   {
     "id": 2081935439,
