@@ -1509,11 +1509,11 @@
     "id": 2880562203,
     "name": "Flue Next",
     "package": "com.flue.launcher",
-    "_rawCode": 30,
-    "version": "2.3.5",
-    "code": 30,
+    "_rawCode": 31,
+    "version": "2.4.0",
+    "code": 31,
     "minSdk": 27,
-    "size": "18.97 MB",
+    "size": "18.99 MB",
     "icon": "assets/images/flue/flue_icon.webp",
     "screenshots": [
       "assets/images/flue/flue_1.webp",
@@ -1522,7 +1522,7 @@
       "assets/images/flue/flue_4.webp"
     ],
     "addedTime": 1777017830878,
-    "updateTime": "2026-11-20",
+    "updateTime": "2026-12-08",
     "description": "Flue 是一个面向 Android 手表的自定义桌面启动器，基于 Kotlin 与 Jetpack Compose 打造，目标是让华强北手表用户拥有接近大厂手表桌面启动器动画的流畅体验。\n目前已支持以下功能\n丝滑流畅的过渡动画与打断动画\n类hyperOS的头部模糊特效\n类似watchOS的应用启动动画\n蜂窝/列表双布局\n副一屏快捷启动\n独立通知中心堆叠效果\n提供内置图片 / 视频表盘与lunch表盘接入\n提供隐藏应用、图标包功能",
     "category": "系统工具",
     "keywords": [
@@ -1530,16 +1530,16 @@
       "自定义桌面",
       "qidong qi"
     ],
-    "downloadUrl": "https://dl.wearstore.top/APK/Flue%20Next2.3.5(Android8.1%2B).apk",
+    "downloadUrl": "https://dl.wearstore.top/APK/Flue%20Next2.4.0(Android8.1%2B).apk",
     "developer": "柚子柚子皮",
     "historyVersion": [
       {
-        "_rawCode": 28,
-        "version": "2.3.3",
-        "code": 28,
+        "_rawCode": 30,
+        "version": "2.3.5",
+        "code": 30,
         "minSdk": 27,
-        "size": "18.93 MB",
-        "downloadUrl": "https://dl.wearstore.top/APK/Flue%20Next2.3.3(Android8.1%2B).apk"
+        "size": "18.97 MB",
+        "downloadUrl": "https://dl.wearstore.top/APK/Flue%20Next2.3.5(Android8.1%2B).apk"
       }
     ]
   },
@@ -1800,13 +1800,16 @@
       "assets/images/halcyon/halcyon_2.webp"
     ],
     "addedTime": 1795142091632,
-    "updateTime": "2026-11-20",
+    "updateTime": "2026-12-08",
     "description": "太阳圆形图标沿外环随时间移动，外环不同颜色表示白天、夜晚、日出日落；两个颜色都很好看；AOD也是好好设计的。需安装两个APP，其中一个是获取城市位置的",
     "category": "表盘美化",
     "keywords": "",
     "downloadUrl": "https://dl.wearstore.top/APK/Halcyon1.0(Android14%2B).apk",
     "developer": "用户名什么意思",
-    "historyVersion": []
+    "historyVersion": [],
+    "recommendIds": [
+      2913013843
+    ]
   },
   {
     "id": 2913013843,
@@ -1820,13 +1823,16 @@
     "icon": "assets/images/halcyonsolsolar/halcyonsolsolar_icon.webp",
     "screenshots": [],
     "addedTime": 1795142091746,
-    "updateTime": "2026-11-20",
-    "description": "",
+    "updateTime": "2026-12-08",
+    "description": "此应用是Halcyon的插件，用来在Halcyon表盘中提供位置信息",
     "category": "系统工具",
     "keywords": "",
     "downloadUrl": "https://dl.wearstore.top/APK/Halcyon%20SOL%20Solar1.0.0(Android14%2B).apk",
     "developer": "用户名什么意思",
-    "historyVersion": []
+    "historyVersion": [],
+    "recommendIds": [
+      3000709498
+    ]
   },
   {
     "id": 3222795145,
@@ -1934,7 +1940,7 @@
     ],
     "addedTime": 1767927072817,
     "updateTime": "2026-01-09",
-    "description": "健康运动居家健身首选APP。\n\nKeep 官方手表应用，支持心率监测指导跑步、骑行、健身等课程训练，并可独立开启户外运动，让燃脂更高效。",
+    "description": "健康运动居家健身首选APP。\nKeep 官方手表应用，支持心率监测指导跑步、骑行、健身等课程训练，并可独立开启户外运动，让燃脂更高效。",
     "category": "健康运动",
     "keywords": [
       "运动健身",
@@ -1945,16 +1951,38 @@
     ],
     "downloadUrl": "https://dl.wearstore.top/APK/keep8.6.40(Android7.1%2B).apk",
     "developer": "北京卡路里科技有限公司",
-    "historyVersion": [
-      {
-        "_rawCode": 6431,
-        "version": "1.2.2",
-        "code": 6431,
-        "minSdk": 23,
-        "size": "19.60 MB",
-        "downloadUrl": "https://dl.wearstore.top/APK/Keep%201.2.2%20(Android%206%20%2B).apk"
-      }
-    ]
+    "historyVersion": []
+  },
+  {
+    "id": 335856075,
+    "name": "Keep旧版",
+    "package": "com.gotokeep.androidwear",
+    "_rawCode": 6431,
+    "version": "1.2.2",
+    "code": 6431,
+    "minSdk": 23,
+    "size": "19.60 MB",
+    "icon": "assets/images/keepjiuban/keepjiuban_icon.webp",
+    "screenshots": [
+      "assets/images/keepjiuban/keepjiuban_1.webp",
+      "assets/images/keepjiuban/keepjiuban_2.webp",
+      "assets/images/keepjiuban/keepjiuban_3.webp",
+      "assets/images/keepjiuban/keepjiuban_4.webp"
+    ],
+    "addedTime": 1796739263743,
+    "updateTime": "2026-12-08",
+    "description": "健康运动居家健身首选APP。\n\nKeep 官方手表应用，支持心率监测指导跑步、骑行、健身等课程训练，并可独立开启户外运动，让燃脂更高效。",
+    "category": "健康运动",
+    "keywords": [
+      "运动健身",
+      "心率监测",
+      "跑步课程",
+      "独立运动",
+      "jian shen"
+    ],
+    "downloadUrl": "https://dl.wearstore.top/APK/Keep%201.2.2%20(Android%206%20%2B).apk",
+    "developer": "北京卡路里科技有限公司",
+    "historyVersion": []
   },
   {
     "id": 2364851282,
@@ -2318,7 +2346,7 @@
     ],
     "addedTime": 1769521974520,
     "updateTime": "2026-11-16",
-    "description": "一款基于米家 API 开发的第三方智能家居控制应用，专为手表端设计。支持浏览与控制米家设备、查看与触发智能场景，并能通过表盘复杂功能快速操作，是腕上的米家遥控器。\n\n2.1.1\n•修复从卡片运行智能场景时可能会提示空的权限问题\n•修复加载场景的指示器没有正确显示的问题",
+    "description": "一款基于米家 API 开发的第三方智能家居控制应用，专为手表端设计。支持浏览与控制米家设备、查看与触发智能场景，并能通过表盘复杂功能快速操作，是腕上的米家遥控器。\n\n3.0.1\n•功能块(卡片)添加新应用配色",
     "category": "生活服务",
     "keywords": [
       "米家",
@@ -11392,14 +11420,14 @@
     ]
   },
   {
-    "id": 830309200,
+    "id": 3359458970,
     "name": "网易云音乐儿童手表版",
-    "package": "com.netease.xtc.cloudmusic",
-    "_rawCode": 29108,
-    "version": "2.9.108",
-    "code": 29108,
+    "package": "com.netease.cloudmusic.watch",
+    "_rawCode": 29106,
+    "version": "2.9.106",
+    "code": 29106,
     "minSdk": 19,
-    "size": "21.10 MB",
+    "size": "20.67 MB",
     "icon": "assets/images/wangyiyunyinleertongshoubiaoban/wangyiyunyinleertongshoubiaoban_icon.webp",
     "screenshots": [
       "assets/images/wangyiyunyinleertongshoubiaoban/wangyiyunyinleertongshoubiaoban_1.webp",
@@ -11407,23 +11435,57 @@
       "assets/images/wangyiyunyinleertongshoubiaoban/wangyiyunyinleertongshoubiaoban_3.webp",
       "assets/images/wangyiyunyinleertongshoubiaoban/wangyiyunyinleertongshoubiaoban_4.webp"
     ],
-    "addedTime": 1788964535054,
-    "updateTime": "2026-09-09",
-    "description": "",
+    "addedTime": 1796739346652,
+    "updateTime": "2026-12-08",
+    "description": "超8亿用户推荐，口碑爆棚的音乐APP!\n\n网易云音乐官方手表应用，提供个性推荐、运动歌单和会员曲库，支持离线畅听与无损音质，是腕上的高品质音乐伴侣。",
     "category": "影音娱乐",
-    "keywords": "",
+    "keywords": [
+      "音乐推荐",
+      "运动歌单",
+      "会员曲库",
+      "无损音质",
+      "离线畅听",
+      "netease cloud music",
+      "ge dan",
+      "tuijian"
+    ],
+    "downloadUrl": "https://dl.wearstore.top/APK/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%902.9.106(Android4.4%2B).apk",
+    "developer": "杭州乐读科技有限公司",
+    "historyVersion": []
+  },
+  {
+    "id": 930969623,
+    "name": "网易云音乐小天才",
+    "package": "com.netease.xtc.cloudmusic",
+    "_rawCode": 29108,
+    "version": "2.9.108",
+    "code": 29108,
+    "minSdk": 19,
+    "size": "21.10 MB",
+    "icon": "assets/images/wangyiyunyinlexiaotiancai/wangyiyunyinlexiaotiancai_icon.webp",
+    "screenshots": [
+      "assets/images/wangyiyunyinlexiaotiancai/wangyiyunyinlexiaotiancai_1.webp",
+      "assets/images/wangyiyunyinlexiaotiancai/wangyiyunyinlexiaotiancai_2.webp",
+      "assets/images/wangyiyunyinlexiaotiancai/wangyiyunyinlexiaotiancai_3.webp",
+      "assets/images/wangyiyunyinlexiaotiancai/wangyiyunyinlexiaotiancai_4.webp"
+    ],
+    "addedTime": 1796739347296,
+    "updateTime": "2026-12-08",
+    "description": "超8亿用户推荐，口碑爆棚的音乐APP!\n\n网易云音乐官方手表应用，提供个性推荐、运动歌单和会员曲库，支持离线畅听与无损音质，是腕上的高品质音乐伴侣。",
+    "category": "影音娱乐",
+    "keywords": [
+      "音乐推荐",
+      "运动歌单",
+      "会员曲库",
+      "无损音质",
+      "离线畅听",
+      "netease cloud music",
+      "ge dan",
+      "tuijian"
+    ],
     "downloadUrl": "https://dl.wearstore.top/APK/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%902.9.108(Android4.4%2B).apk",
     "developer": "杭州乐读科技有限公司",
-    "historyVersion": [
-      {
-        "_rawCode": 29106,
-        "version": "2.9.106",
-        "code": 29106,
-        "minSdk": 19,
-        "size": "20.67 MB",
-        "downloadUrl": "https://dl.wearstore.top/APK/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%902.9.106(Android4.4%2B).apk"
-      }
-    ]
+    "historyVersion": []
   },
   {
     "id": 512766534,
@@ -12811,11 +12873,11 @@
     "id": 3956258557,
     "name": "酷我音乐",
     "package": "cn.kuwo.wearplayer",
-    "_rawCode": 243,
-    "version": "2.4.3",
-    "code": 243,
-    "minSdk": 26,
-    "size": "9.24 MB",
+    "_rawCode": 247,
+    "version": "2.4.7",
+    "code": 247,
+    "minSdk": 19,
+    "size": "10.53 MB",
     "icon": "assets/images/kuwoyinle/kuwoyinle_icon.webp",
     "screenshots": [
       "assets/images/kuwoyinle/kuwoyinle_1.webp",
@@ -12823,7 +12885,7 @@
       "assets/images/kuwoyinle/kuwoyinle_3.webp"
     ],
     "addedTime": 1764730774626,
-    "updateTime": "2026-01-09",
+    "updateTime": "2026-12-08",
     "description": "海量正版音乐、小说、相声任你听。\n\n酷我音乐官方手表应用，依托腾讯音乐海量曲库，提供飙升榜、新歌榜等精选歌单，畅听正版音乐、小说与相声等内容。",
     "category": "影音娱乐",
     "keywords": [
@@ -12836,16 +12898,16 @@
       "yinyue",
       "gequ"
     ],
-    "downloadUrl": "https://dl.wearstore.top/APK/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%902.4.3(Android8%2B).apk",
+    "downloadUrl": "https://dl.wearstore.top/APK/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%902.4.7(Android4.4%2B).apk",
     "developer": "北京酷我科技有限公司",
     "historyVersion": [
       {
-        "_rawCode": 242,
-        "version": "2.4.2",
-        "code": 242,
-        "minSdk": 19,
-        "size": "9.38 MB",
-        "downloadUrl": "https://dl.wearstore.top/APK/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%90%202.4.2%20(Android%204.4%20%2B).apk"
+        "_rawCode": 243,
+        "version": "2.4.3",
+        "code": 243,
+        "minSdk": 26,
+        "size": "9.24 MB",
+        "downloadUrl": "https://dl.wearstore.top/APK/%E9%85%B7%E6%88%91%E9%9F%B3%E4%B9%902.4.3(Android8%2B).apk"
       }
     ]
   },
@@ -13176,11 +13238,11 @@
     "id": 84101276,
     "name": "零度音乐",
     "package": "ml.sky233.zero.music",
-    "_rawCode": 105,
-    "version": "3.2.0-fix8",
-    "code": 105,
+    "_rawCode": 110,
+    "version": "3.2.2",
+    "code": 110,
     "minSdk": 23,
-    "size": "11.36 MB",
+    "size": "11.44 MB",
     "icon": "assets/images/lingduyinle/lingduyinle_icon.webp",
     "screenshots": [
       "assets/images/lingduyinle/lingduyinle_1.webp",
@@ -13189,7 +13251,7 @@
       "assets/images/lingduyinle/lingduyinle_4.webp"
     ],
     "addedTime": 1764730777137,
-    "updateTime": "2026-11-08",
+    "updateTime": "2026-12-08",
     "description": "零度音乐是一款专注于智能手表使用体验的本地音乐播放器。应用不提供在线音乐、音乐下载或流媒体服务，只用于播放用户设备中已有的本地音频文件。\n\n你可以在手表上扫描并管理本地音乐，按歌曲、专辑、歌手和歌单浏览音乐库；播放页支持歌词显示、封面背景、播放队列、播放模式切换和定时关闭。针对手表的小屏和圆屏场景，零度音乐重新设计了界面布局，让日常播放、查找和管理歌曲更加顺手。\n\n应用还支持手机端辅助功能，可通过扫码连接手表，将手机音乐上传到手表，并管理手表端音乐库和歌单。传输过程支持分片上传和任务恢复，适合批量导入本地音乐。\n\n主要功能\n\n- 本地音乐扫描与播放\n- 歌曲、专辑、歌手、歌单分类管理\n- 歌词显示与歌词样式设置\n- 播放队列、随机播放、单曲循环等播放模式\n- 均衡器、压限器和应用音量调节\n- 定时关闭、蓝牙线控、滚轮调节音量\n- 自定义主题、字体、背景和界面缩放\n- 手机扫码连接手表，上传音乐并同步歌单\n\n说明\n零度音乐仅支持播放用户已拥有的本地音频文件，不包含任何音乐版权内容，不提供在线搜索、在线播放或下载音乐功能。使用前请确保设备中已有合法来源的音乐文件。",
     "category": "影音娱乐",
     "keywords": [
@@ -13201,16 +13263,16 @@
       "听歌",
       "zeromusic"
     ],
-    "downloadUrl": "https://dl.wearstore.top/APK/%E9%9B%B6%E5%BA%A6%E9%9F%B3%E4%B9%903.2.0-fix8(Android6%2B).apk",
+    "downloadUrl": "https://dl.wearstore.top/APK/%E9%9B%B6%E5%BA%A6%E9%9F%B3%E4%B9%903.2.2(Android6%2B).apk",
     "developer": "sky233",
     "historyVersion": [
       {
-        "_rawCode": 86,
-        "version": "3.1.0",
-        "code": 86,
+        "_rawCode": 105,
+        "version": "3.2.0-fix8",
+        "code": 105,
         "minSdk": 23,
-        "size": "12.46 MB",
-        "downloadUrl": "https://dl.wearstore.top/APK/%E9%9B%B6%E5%BA%A6%E9%9F%B3%E4%B9%903.1.0-fix1(Android6%2B).apk"
+        "size": "11.36 MB",
+        "downloadUrl": "https://dl.wearstore.top/APK/%E9%9B%B6%E5%BA%A6%E9%9F%B3%E4%B9%903.2.0-fix8(Android6%2B).apk"
       },
       {
         "_rawCode": 33,
