@@ -2995,6 +2995,37 @@
     "contributor": "清漓染"
   },
   {
+    "id": 2237173980,
+    "name": "万文管理（公测版）",
+    "package": "com.dudu.omnifiles",
+    "_rawCode": 4,
+    "version": "1.0.4",
+    "code": 4,
+    "minSdk": 26,
+    "size": "11.31 MB",
+    "icon": "assets/images/omnifiles/omnifiles_icon.webp",
+    "screenshots": [
+      "assets/images/omnifiles/omnifiles_1.webp",
+      "assets/images/omnifiles/omnifiles_2.webp",
+      "assets/images/omnifiles/omnifiles_3.webp"
+    ],
+    "addedTime": 1796829831676,
+    "updateTime": "2026-12-09",
+    "description": "万文管理（公测版）是一款专为Android手表设计的文件浏览器，界面精美、功能强大且易上手。支持浏览本地目录、按文件类别管理、管理并导出设备软件、收藏整理资源、一站式浏览和播放文件；支持通过万文传输、Flix快传、LocalSend和微信文件传输助手（实验性）互传文件。测试版期间免费开放，可购买“万系许可证”买断。",
+    "category": "系统工具",
+    "keywords": [
+      "文件浏览器",
+      "文件管理",
+      "文件传输",
+      "LocalSend",
+      "Flix快传",
+      "万系许可证"
+    ],
+    "downloadUrl": "https://dl.wearstore.top/APK/OmniFiles1.0.4(Android8%2B).apk",
+    "developer": "TheFileCompanyWorks",
+    "historyVersion": []
+  },
+  {
     "id": 2017557869,
     "name": "OnePlus like",
     "package": "com.watchfacestudio.oneplus_like",
@@ -3548,46 +3579,89 @@
     "id": 4222932537,
     "name": "QQ音乐",
     "package": "com.tencent.qqmusicwatch",
+    "_rawCode": 4,
+    "version": "1.1.0.9",
+    "code": 4,
+    "minSdk": 23,
+    "size": "11.24 MB",
+    "icon": "assets/images/qqyinle/qqyinle_icon.webp",
+    "screenshots": [
+      "assets/images/qqyinle/qqyinle_1.webp",
+      "assets/images/qqyinle/qqyinle_2.webp",
+      "assets/images/qqyinle/qqyinle_3.webp"
+    ],
+    "addedTime": 1796830820794,
+    "updateTime": "2026-12-09",
+    "description": "QQ音乐手表版，提供海量精品音乐和无损曲库，支持个性化推荐，界面简洁时尚、操作流畅便捷，适合作为智能手表上的音乐伴侣。",
+    "category": "影音娱乐",
+    "keywords": [
+      "无损音乐",
+      "海量曲库",
+      "个性化推荐",
+      "音乐播放"
+    ],
+    "downloadUrl": "https://dl.wearstore.top/APK/QQ%E9%9F%B3%E4%B9%901.1.0.9(Android6%2B).apk",
+    "developer": "腾讯音乐娱乐（深圳）有限公司",
+    "historyVersion": []
+  },
+  {
+    "id": 1368226114,
+    "name": "QQ音乐adult",
+    "package": "com.tencent.qqmusicwatch.adult",
+    "_rawCode": 20105,
+    "version": "2.1.5",
+    "code": 20105,
+    "minSdk": 25,
+    "size": "8.90 MB",
+    "icon": "assets/images/qqyinleadult/qqyinleadult_icon.webp",
+    "screenshots": [
+      "assets/images/qqyinleadult/qqyinleadult_1.webp",
+      "assets/images/qqyinleadult/qqyinleadult_2.webp",
+      "assets/images/qqyinleadult/qqyinleadult_3.webp",
+      "assets/images/qqyinleadult/qqyinleadult_4.webp"
+    ],
+    "addedTime": 1796830822160,
+    "updateTime": "2026-12-09",
+    "description": "QQ音乐手表版，提供海量精品音乐和无损曲库，支持个性化推荐，界面简洁时尚、操作流畅便捷，适合作为智能手表上的音乐伴侣。",
+    "category": "影音娱乐",
+    "keywords": [
+      "无损音乐",
+      "海量曲库",
+      "个性化推荐",
+      "音乐播放"
+    ],
+    "downloadUrl": "https://dl.wearstore.top/APK/QQ%E9%9F%B3%E4%B9%902.1.5(Android7%EF%BC%8C1%2B).apk",
+    "developer": "腾讯音乐娱乐（深圳）有限公司",
+    "historyVersion": []
+  },
+  {
+    "id": 1163641609,
+    "name": "QQ音乐小天才",
+    "package": "com.tencent.qqmusicwatch",
     "_rawCode": 21,
     "version": "2.0.4",
     "code": 21,
     "minSdk": 23,
     "size": "10.58 MB",
-    "icon": "assets/images/qqyinle/qqyinle_icon.webp",
+    "icon": "assets/images/qqyinlexiaotiancai/qqyinlexiaotiancai_icon.webp",
     "screenshots": [
-      "assets/images/qqyinle/qqyinle_1.webp",
-      "assets/images/qqyinle/qqyinle_2.webp",
-      "assets/images/qqyinle/qqyinle_3.webp",
-      "assets/images/qqyinle/qqyinle_4.webp",
-      "assets/images/qqyinle/qqyinle_5.webp",
-      "assets/images/qqyinle/qqyinle_6.webp"
+      "assets/images/qqyinlexiaotiancai/qqyinlexiaotiancai_1.webp",
+      "assets/images/qqyinlexiaotiancai/qqyinlexiaotiancai_2.webp",
+      "assets/images/qqyinlexiaotiancai/qqyinlexiaotiancai_3.webp"
     ],
-    "addedTime": 1764730690904,
-    "updateTime": "2025-12-12",
-    "description": "应用截图1-3为2.x，4-6为1.x\n\n拥有海量正版曲库的音乐娱乐平台。不仅提供高品质音乐与智能歌单推荐，更依托腾讯生态，拥有如周杰伦等众多明星歌曲的独家版权，是音乐爱好者的听歌首选。",
+    "addedTime": 1796829840267,
+    "updateTime": "2026-12-09",
+    "description": "QQ音乐手表版，提供海量精品音乐和无损曲库，支持个性化推荐，界面简洁时尚、操作流畅便捷，适合作为智能手表上的音乐伴侣。",
     "category": "影音娱乐",
     "keywords": [
-      "企鹅",
-      "无损",
-      "歌单",
-      "周杰伦",
-      "jay",
-      "mp3",
-      "listen",
-      "qqyinyue"
+      "无损音乐",
+      "海量曲库",
+      "个性化推荐",
+      "音乐播放"
     ],
     "downloadUrl": "https://dl.wearstore.top/APK/QQ%E9%9F%B3%E4%B9%902.0.4(Android6%2B).apk",
     "developer": "腾讯音乐娱乐（深圳）有限公司",
-    "historyVersion": [
-      {
-        "_rawCode": 4,
-        "version": "1.1.0.9",
-        "code": 4,
-        "minSdk": 23,
-        "size": "11.24 MB",
-        "downloadUrl": "https://dl.wearstore.top/APK/QQ%E9%9F%B3%E4%B9%901.1.0.9(Android6%2B).apk"
-      }
-    ]
+    "historyVersion": []
   },
   {
     "id": 3989188934,
@@ -7896,35 +7970,63 @@
     "historyVersion": []
   },
   {
-    "id": 3166253700,
+    "id": 751073771,
     "name": "咪咕音乐",
+    "package": "com.migu.watch",
+    "_rawCode": 5,
+    "version": "1.0.4",
+    "code": 5,
+    "minSdk": 26,
+    "size": "9.64 MB",
+    "icon": "assets/images/miguyinle/miguyinle_icon.webp",
+    "screenshots": [
+      "assets/images/miguyinle/miguyinle_1.webp",
+      "assets/images/miguyinle/miguyinle_2.webp",
+      "assets/images/miguyinle/miguyinle_3.webp",
+      "assets/images/miguyinle/miguyinle_4.webp"
+    ],
+    "addedTime": 1796829867614,
+    "updateTime": "2026-12-09",
+    "description": "咪咕音乐手表版，主打腕上好歌、无限畅听。支持收藏歌曲与歌单、创建专属歌单、每日个性化推荐、场景歌单广场、热门排行榜、正版曲库，以及语音搜索和手动搜索，方便在智能手表上随时发现和播放音乐。",
+    "category": "影音娱乐",
+    "keywords": [
+      "音乐播放",
+      "歌单",
+      "每日推荐",
+      "排行榜",
+      "正版曲库"
+    ],
+    "downloadUrl": "https://dl.wearstore.top/APK/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%901.0.4(Android8%2B).apk",
+    "developer": "咪咕音乐有限公司",
+    "historyVersion": []
+  },
+  {
+    "id": 887999430,
+    "name": "咪咕音乐儿童手表版",
     "package": "com.fzbosun.watch.migumusic",
     "_rawCode": 355,
     "version": "3.5.5",
     "code": 355,
     "minSdk": 19,
     "size": "5.70 MB",
-    "icon": "assets/images/miguyinle/miguyinle_icon.webp",
+    "icon": "assets/images/miguyinleertongshoubiaoban/miguyinleertongshoubiaoban_icon.webp",
     "screenshots": [
-      "assets/images/miguyinle/miguyinle_1.webp",
-      "assets/images/miguyinle/miguyinle_2.webp",
-      "assets/images/miguyinle/miguyinle_3.webp",
-      "assets/images/miguyinle/miguyinle_4.webp",
-      "assets/images/miguyinle/miguyinle_5.webp"
+      "assets/images/miguyinleertongshoubiaoban/miguyinleertongshoubiaoban_1.webp",
+      "assets/images/miguyinleertongshoubiaoban/miguyinleertongshoubiaoban_2.webp",
+      "assets/images/miguyinleertongshoubiaoban/miguyinleertongshoubiaoban_3.webp",
+      "assets/images/miguyinleertongshoubiaoban/miguyinleertongshoubiaoban_4.webp",
+      "assets/images/miguyinleertongshoubiaoban/miguyinleertongshoubiaoban_5.webp"
     ],
-    "addedTime": 1766329363769,
-    "updateTime": "2025-12-21",
-    "description": "咪咕音乐官方应用，提供海量正版曲库、精选场景歌单、沉浸式极光音效与视频彩铃等特色功能，并支持‘一起听’、云包厢等社交互动，打造全方位的音乐娱乐体验。",
+    "addedTime": 1796829867876,
+    "updateTime": "2026-12-09",
+    "description": "咪咕音乐手表版，主打腕上好歌、无限畅听。支持收藏歌曲与歌单、创建专属歌单、每日个性化推荐、场景歌单广场、热门排行榜、正版曲库，以及语音搜索和手动搜索，方便在智能手表上随时发现和播放音乐。",
     "category": "影音娱乐",
     "keywords": [
-      "听歌",
-      "音效",
-      "视频彩铃",
-      "一起听",
-      "migu music",
-      "yinyue bofang",
-      "gequ",
-      "miguyinyue"
+      "音乐播放",
+      "歌单",
+      "每日推荐",
+      "排行榜",
+      "正版曲库"
     ],
     "downloadUrl": "https://dl.wearstore.top/APK/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90%203.5.5%20(Android%204.4%20%2B).apk",
     "developer": "咪咕音乐有限公司",
@@ -7968,11 +8070,11 @@
     "id": 2721028276,
     "name": "哔哩哔哩",
     "package": "com.bilibili.bilithings.watch",
-    "_rawCode": 2110006,
-    "version": "2.11.6",
-    "code": 2110006,
+    "_rawCode": 2110007,
+    "version": "2.11.7",
+    "code": 2110007,
     "minSdk": 26,
-    "size": "96.22 MB",
+    "size": "96.24 MB",
     "icon": "assets/images/bilibili/bilibili_icon.webp",
     "screenshots": [
       "assets/images/bilibili/bilibili_1.webp",
@@ -7982,7 +8084,7 @@
       "assets/images/bilibili/bilibili_5.webp"
     ],
     "addedTime": 1795683245556,
-    "updateTime": "2026-11-26",
+    "updateTime": "2026-12-09",
     "description": "听和看随时换，手机进度接着播\n哔哩哔哩手表版是b站官方专为智能手表打造的 轻量娱乐应用。针对小屏尺寸和通勤运动场景进 行了深度优化，界面布局清爽，信息层级精简， 支持表冠转动与手势滑动，抬腕即可单手完成操 作。软件提供听视频与看视频双播放模式，集成 播客电台、精选推荐以及海量up主原创视频，并 支持收藏、离线缓存与全局悬浮播控，无网络也 能继续看。用户可通过手机b站登录，与手机端 同步收藏夹和播放记录，随时接着上次的进度继 续播放，让通勤、健身和排队等待的碎片时间都 有声有趣。",
     "category": "影音娱乐",
     "keywords": [
@@ -7992,9 +8094,18 @@
       "播客电台",
       "播放记录同步"
     ],
-    "downloadUrl": "https://dl.wearstore.top/APK/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A92.11.6(Android8%2B).apk",
+    "downloadUrl": "",
     "developer": "上海宽娱数码科技有限公司",
-    "historyVersion": []
+    "historyVersion": [
+      {
+        "_rawCode": 2110006,
+        "version": "2.11.6",
+        "code": 2110006,
+        "minSdk": 26,
+        "size": "96.22 MB",
+        "downloadUrl": "https://dl.wearstore.top/APK/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A92.11.6(Android8%2B).apk"
+      }
+    ]
   },
   {
     "id": 2913175280,
