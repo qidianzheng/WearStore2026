@@ -1863,6 +1863,31 @@
     "WFcategory": "动态表盘"
   },
   {
+    "id": 2421416766,
+    "name": "Hermès航海",
+    "package": "local.hermes.maritime",
+    "_rawCode": 3,
+    "version": "1.2",
+    "code": 3,
+    "minSdk": 36,
+    "size": "0.56 MB",
+    "icon": "assets/images/hermshanghai/hermshanghai_icon.webp",
+    "screenshots": [
+      "assets/images/hermshanghai/hermshanghai_1.webp",
+      "assets/images/hermshanghai/hermshanghai_2.webp",
+      "assets/images/hermshanghai/hermshanghai_3.webp"
+    ],
+    "addedTime": 1796915577632,
+    "updateTime": "2026-12-10",
+    "description": "左侧字标沿秒圈弯曲。开启手表的通知读取授权后，直接使用三星系统计时器；表盘会在双行时钟上方显示系统通知中的剩余时间，暂停时显示暂停标记，取消后恢复蓝色秒圈。橙圈表示当前一分钟的剩余秒数。没有独立计时设置页。通知由设备本地处理，仅解析三星计时器数据。在测试手表上未找到可从应用启动的通知授权设置页面；已授权的测试设备日常使用无需调试。若三星更新其计时通知格式，可能需要更新适配。",
+    "category": "表盘美化",
+    "WFcategory": "简约",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/Herm%C3%A8s%E8%88%AA%E6%B5%B71.2(Android16%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
+  },
+  {
     "id": 2098883575,
     "name": "IT之家",
     "package": "com.ruanmei.ithome.watch",
@@ -2845,6 +2870,78 @@
     "developer": "无源流沙",
     "historyVersion": [],
     "phoneLink": "https://pan.baidu.com/s/10H7bYCRBjgjCxni2k94NkQ?pwd=e78t"
+  },
+  {
+    "id": 558700606,
+    "name": "Nike回弹",
+    "package": "local.faceports.nikebounce",
+    "_rawCode": 2,
+    "version": "1.1",
+    "code": 2,
+    "minSdk": 36,
+    "size": "1.27 MB",
+    "icon": "assets/images/nikehuidan/nikehuidan_icon.webp",
+    "screenshots": [
+      "assets/images/nikehuidan/nikehuidan_1.gif",
+      "assets/images/nikehuidan/nikehuidan_2.webp"
+    ],
+    "addedTime": 1796915589467,
+    "updateTime": "2026-12-10",
+    "description": "以 24S132 的 NTKMagmaFaceBundle、Victory 字体和 Nike 图标为依据。原版使用 Metal 弹簧网格，本版用预计算的局部位移纹理近似点按和换分钟的回摆，并用 WFF 加速度变换响应腕动。十组单色支持切换背景和多语言名称。点按响应以数字为单位，三星系统会叠加触摸反馈。机械表冠未实现。息屏使用静态描边。真实步伐和抬腕的力度尚未与 Apple Watch 真机校准。",
+    "category": "表盘美化",
+    "WFcategory": "简约",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/Nike%E5%9B%9E%E5%BC%B91.1(Android16%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
+  },
+  {
+    "id": 3933798582,
+    "name": "Nike地球",
+    "package": "local.faceports.nikeglobe",
+    "_rawCode": 2,
+    "version": "1.1",
+    "code": 2,
+    "minSdk": 36,
+    "size": "4.31 MB",
+    "icon": "assets/images/nikediqiu/nikediqiu_icon.webp",
+    "screenshots": [
+      "assets/images/nikediqiu/nikediqiu_1.webp",
+      "assets/images/nikediqiu/nikediqiu_2.webp"
+    ],
+    "addedTime": 1796915589739,
+    "updateTime": "2026-12-10",
+    "description": "亮屏跟随当前秒数显示固件中的 Globe_00 至 Globe_59，息屏切换到独立 Globe 网格。上下两行使用内嵌 Vivaldi 字体的小时和分钟连字。提供 23 种固件配色与一个参考官方预览图制作的黑底珊瑚色方案。1.1 移除四角组件，网格、时间和标志整体放大 20%。中央标志为装饰。",
+    "category": "表盘美化",
+    "WFcategory": "简约",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/Nike%E5%9C%B0%E7%90%831.1(Android16%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
+  },
+  {
+    "id": 897488021,
+    "name": "Nike混合",
+    "package": "local.faceports.nikehybrid",
+    "_rawCode": 4,
+    "version": "1.3",
+    "code": 4,
+    "minSdk": 36,
+    "size": "1.11 MB",
+    "icon": "assets/images/nikehunhe/nikehunhe_icon.webp",
+    "screenshots": [
+      "assets/images/nikehunhe/nikehunhe_1.webp",
+      "assets/images/nikehunhe/nikehunhe_2.webp"
+    ],
+    "addedTime": 1796915589904,
+    "updateTime": "2026-12-10",
+    "description": "默认双行数字采用 24S132 固件内嵌的 Victory Italic 和 Nike Hybrid 专用 Swoosh，息屏使用 Victory Outline Italic。提供 12 组配色、数字与两种指针样式、全屏和圆形刻度盘。四角可单独配置专用图案或关闭，默认对应电话、训练、信息和音乐。电话、跑者、气泡和音符取自官方预览，闹钟和心率图标来自固件。日期、电量按实时数据绘制。系统组件可替换角位显示，底部弧形文字槽默认留空。",
+    "category": "表盘美化",
+    "WFcategory": "简约",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/Nike%E6%B7%B7%E5%90%881.3(Android16%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
   },
   {
     "id": 578867702,
@@ -4455,7 +4552,7 @@
     "version": "1.0",
     "code": 1,
     "minSdk": 25,
-    "size": "1.41 MB",
+    "size": "1.42 MB",
     "icon": "assets/images/tengjisuanqi/tengjisuanqi_icon.webp",
     "screenshots": [
       "assets/images/tengjisuanqi/tengjisuanqi_1.webp",
@@ -4831,6 +4928,30 @@
     "developer": "",
     "historyVersion": [],
     "WFcategory": "模拟表盘"
+  },
+  {
+    "id": 2280958066,
+    "name": "Ultra模块",
+    "package": "local.faceports.modularultra",
+    "_rawCode": 3,
+    "version": "1.2",
+    "code": 3,
+    "minSdk": 36,
+    "size": "0.22 MB",
+    "icon": "assets/images/ultramokuai/ultramokuai_icon.webp",
+    "screenshots": [
+      "assets/images/ultramokuai/ultramokuai_1.webp",
+      "assets/images/ultramokuai/ultramokuai_2.webp"
+    ],
+    "addedTime": 1796915609814,
+    "updateTime": "2026-12-10",
+    "description": "七个系统组件位、六种时间样式、五种配色，可选秒数表圈和手动红色夜间模式。时间数字来自 watchOS 24S132 的 Foghorn 字体，布局适配 Galaxy 圆屏。组件接入 Wear OS 数据源，示例图使用固定读数。海拔表圈使用三星指南针气压组件的实测值，以标准大气压估算高度。左右按固件分档绘制英尺和米的刻度，底部显示近似米数。默认多色布局使用上方日期、大时间、中央半圆仪表及底部等大的三个组件。中部默认读取手表电量，表圈继续显示海拔。训练负荷和水深表圈暂未移植。",
+    "category": "表盘美化",
+    "WFcategory": "仪表盘/数据风",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/Ultra%E6%A8%A1%E5%9D%971.2(Android16%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
   },
   {
     "id": 2605943762,
@@ -7419,6 +7540,30 @@
     "historyVersion": []
   },
   {
+    "id": 2906165172,
+    "name": "健身记录数字",
+    "package": "local.faceports.activitydigital",
+    "_rawCode": 2,
+    "version": "1.1",
+    "code": 2,
+    "minSdk": 36,
+    "size": "0.28 MB",
+    "icon": "assets/images/jianshenjilushuzi/jianshenjilushuzi_icon.webp",
+    "screenshots": [
+      "assets/images/jianshenjilushuzi/jianshenjilushuzi_1.webp",
+      "assets/images/jianshenjilushuzi/jianshenjilushuzi_2.webp"
+    ],
+    "addedTime": 1796915631380,
+    "updateTime": "2026-12-10",
+    "description": "示意图的数字与天气为固定样本。中央三环可显示所选数据源提供的进度，右侧同时显示读数。只有文本的提供程序仅显示文本；缺少数值来源时留空或显示短横线。内环默认接入 Wear OS 当日步数与步数目标，脚印表示步数；可以在编辑器关闭步数并选择兼容的站立数据源。活动能量、锻炼分钟与站立小时尚未自动对接三星健康。支持秒数开关、六种时间颜色、两个上方组件及一个底部组件。息屏仅显示时分与降低亮度的活动信息。",
+    "category": "表盘美化",
+    "WFcategory": "仪表盘/数据风",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/%E5%81%A5%E8%BA%AB%E8%AE%B0%E5%BD%95%E6%95%B0%E5%AD%971.1(Android16%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
+  },
+  {
     "id": 4193362902,
     "name": "像素宠物",
     "package": "com.example.pixelpet",
@@ -7700,6 +7845,30 @@
         "downloadUrl": "https://dl.wearstore.top/APK/%E5%88%BB%E8%AF%8D0.21Beta(Android9%2B).apk"
       }
     ]
+  },
+  {
+    "id": 1825350427,
+    "name": "加州",
+    "package": "local.faceports.california",
+    "_rawCode": 2,
+    "version": "1.1",
+    "code": 2,
+    "minSdk": 36,
+    "size": "0.14 MB",
+    "icon": "assets/images/jiazhou/jiazhou_icon.webp",
+    "screenshots": [
+      "assets/images/jiazhou/jiazhou_1.webp",
+      "assets/images/jiazhou/jiazhou_2.webp"
+    ],
+    "addedTime": 1796915634022,
+    "updateTime": "2026-12-10",
+    "description": "1.1 默认使用圆形奶白配色，上图为 1.0 实拍，数字使用 watchOS 24S132 加州表盘内嵌的 SF Compact Numerals Bold。提供六种数字样式、六款配色和一个可更换的短文本组件，默认显示日期。指针长度和刻度半径已适配 Galaxy 圆屏。息屏采用黑底、保留时分针并隐藏秒针，配色含移植取值。",
+    "category": "表盘美化",
+    "WFcategory": "简约",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/%E5%8A%A0%E5%B7%9E1.1(Android16%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
   },
   {
     "id": 3770160385,
@@ -8573,6 +8742,30 @@
     "historyVersion": []
   },
   {
+    "id": 4259913102,
+    "name": "大文字",
+    "package": "local.faceports.xlarge",
+    "_rawCode": 4,
+    "version": "1.3",
+    "code": 4,
+    "minSdk": 36,
+    "size": "0.16 MB",
+    "icon": "assets/images/dawenzi/dawenzi_icon.webp",
+    "screenshots": [
+      "assets/images/dawenzi/dawenzi_1.webp",
+      "assets/images/dawenzi/dawenzi_2.webp"
+    ],
+    "addedTime": 1796915647199,
+    "updateTime": "2026-12-10",
+    "description": "默认两行纯时间。选择一个组件后，时间连同冒号移到顶部一行，组件占据下方的大圆区。",
+    "category": "表盘美化",
+    "WFcategory": "简约",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/%E5%A4%A7%E6%96%87%E5%AD%971.3(Android16%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
+  },
+  {
     "id": 2562316298,
     "name": "大迫杰",
     "package": "com.watchfacestudio.SuguruOsako",
@@ -9146,6 +9339,54 @@
         "downloadUrl": "https://dl.wearstore.top/APK/%E5%BC%A6%E7%94%B5%E5%AD%90%E4%B9%A6Wear1.2.0(Android8%2B).apk"
       }
     ]
+  },
+  {
+    "id": 1564637872,
+    "name": "彩虹光辉",
+    "package": "local.faceports.prideradiance",
+    "_rawCode": 11,
+    "version": "1.10",
+    "code": 11,
+    "minSdk": 36,
+    "size": "33.83 MB",
+    "icon": "assets/images/caihongguanghui/caihongguanghui_icon.webp",
+    "screenshots": [
+      "assets/images/caihongguanghui/caihongguanghui_1.webp",
+      "assets/images/caihongguanghui/caihongguanghui_2.webp"
+    ],
+    "addedTime": 1796915651022,
+    "updateTime": "2026-12-10",
+    "description": "适用于支持 WFF 4 的 Wear OS 6 或更新版本。安装后在手表的表盘选择器中选用；在系统编辑页可选 I–V 五组配色。名称和配色辅助说明使用固件的本地化资源。\n数字网格、纹理坐标和五组配色来自 watchOS 24S132 固件。五组配色的光流均按各自的色表和混合参数绘制，在 32 秒内经过 32 个关键位置，Wear OS 在相邻位置间按 30 帧/秒的目标插值。Apple 的getDesiredFPSForDevice: 请求 30 或 60 帧/秒。圆屏版的排版、光流初始相位、循环、插值与光晕滤波经过适配。\n息屏按各配色的 tritium 设置生成，使用专用颜色、色段长度、字形加宽和无外发光的静态绘制。相位与亮度映射仍是移植值，尚无同机同刻的 Apple 实拍校准。",
+    "category": "表盘美化",
+    "WFcategory": "简约",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/%E5%BD%A9%E8%99%B9%E5%85%89%E8%BE%891.10(Android16%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
+  },
+  {
+    "id": 3251353157,
+    "name": "彩虹线条",
+    "package": "local.faceports.pridethreads",
+    "_rawCode": 2,
+    "version": "1.1",
+    "code": 2,
+    "minSdk": 36,
+    "size": "0.19 MB",
+    "icon": "assets/images/caihongxiantiao/caihongxiantiao_icon.webp",
+    "screenshots": [
+      "assets/images/caihongxiantiao/caihongxiantiao_1.webp",
+      "assets/images/caihongxiantiao/caihongxiantiao_2.webp"
+    ],
+    "addedTime": 1796915651124,
+    "updateTime": "2026-12-10",
+    "description": "16 根彩线的宽度组成两行时间，点按一根线会触发局部振动。三星编辑器提供浅色和深色背景，表盘名称与背景名称跟随系统语言。\n24S132 的 NTKLilypadFaceBundle 提供数字图集、数字起止位置、灰度到线宽的查找表，以及两组各 16 个 RGBA 值。生成器复用单色遮罩，并按每根线的位置着色。圆屏布局参照官方 10:09 图调整。点按和亮屏振动使用 WFF 的 TAP 与 ON_VISIBLE 播放预绘波形。原版的噪声、跨线物理传播、腕部运动与数码表冠连续输入尚未复现。息屏使用黑底、窄线和静止数字。",
+    "category": "表盘美化",
+    "WFcategory": "简约",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/%E5%BD%A9%E8%99%B9%E7%BA%BF%E6%9D%A11.1(Android36%2B).apk",
+    "developer": "Charlie3xtra",
+    "historyVersion": []
   },
   {
     "id": 2395269569,
@@ -10179,11 +10420,11 @@
     "updateTime": "2026-12-10",
     "description": "大劳表盘，可以自定义表盘颜色，包括夜光模式，支持AOD息屏模式",
     "category": "表盘美化",
-    "WFcategory": "模拟表盘",
     "keywords": "",
     "downloadUrl": "https://dl.wearstore.top/APK/%E6%9C%BA%E6%A2%B0%E5%A4%9C%E5%85%89%E6%BB%A1%E5%B1%8F%E7%89%881.0.8(Android13%2B).apk",
     "developer": "其实不洒脱",
-    "historyVersion": []
+    "historyVersion": [],
+    "WFcategory": "模拟表盘"
   },
   {
     "id": 1323315513,
