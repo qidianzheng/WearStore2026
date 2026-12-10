@@ -3622,7 +3622,7 @@
     ],
     "addedTime": 1796830822160,
     "updateTime": "2026-12-09",
-    "description": "QQ音乐手表版，提供海量精品音乐和无损曲库，支持个性化推荐，界面简洁时尚、操作流畅便捷，适合作为智能手表上的音乐伴侣。",
+    "description": "海量精品好音乐，你想听的都在这里。\n海量的无损音乐曲库，优质而上乘的听觉享受。\n个性化推荐，依你的口味定制专属音乐内容。\n界面简洁时尚，操作流畅便捷，陪伴每个精彩瞬间，是专属你的时尚音乐伴侣。",
     "category": "影音娱乐",
     "keywords": [
       "无损音乐",
@@ -4454,8 +4454,8 @@
     "_rawCode": 1,
     "version": "1.0",
     "code": 1,
-    "minSdk": 30,
-    "size": "1.42 MB",
+    "minSdk": 25,
+    "size": "1.41 MB",
     "icon": "assets/images/tengjisuanqi/tengjisuanqi_icon.webp",
     "screenshots": [
       "assets/images/tengjisuanqi/tengjisuanqi_1.webp",
@@ -4464,14 +4464,14 @@
       "assets/images/tengjisuanqi/tengjisuanqi_4.webp"
     ],
     "addedTime": 1790772137225,
-    "updateTime": "2026-09-30",
+    "updateTime": "2026-12-10",
     "description": "一款功能极其丰富的科学计算器，支持函数绘图、方程求解、方程组、不等式、调性分析、函数求导、定积分、线性回归、进制转换、化学配平、元素周期表等。历史记录可单独插入算式或结果，上下左右滑动触发更多功能。",
     "category": "效率办公",
     "keywords": [
       "科学计算器",
       "jisuanqi"
     ],
-    "downloadUrl": "https://dl.wearstore.top/APK/TENG%E8%AE%A1%E7%AE%97%E5%99%A81.0(Android11%2B).apk",
+    "downloadUrl": "https://dl.wearstore.top/APK/TENG%E8%AE%A1%E7%AE%97%E5%99%A81.0(Android7%2B).apk",
     "developer": "TENG",
     "historyVersion": []
   },
@@ -10160,6 +10160,30 @@
         "downloadUrl": "https://dl.wearstore.top/APK/%E5%90%91%E7%94%9F%E6%B4%BB%E6%8C%A5%E6%8B%B3%E5%90%A71.0.3(Android11%2B).apk"
       }
     ]
+  },
+  {
+    "id": 218986003,
+    "name": "机械夜光满屏版",
+    "package": "com.custom.watchface.mechanicallume.nobezel",
+    "_rawCode": 8,
+    "version": "1.0.8",
+    "code": 8,
+    "minSdk": 33,
+    "size": "2.31 MB",
+    "icon": "assets/images/jixieyeguangmanpingban/jixieyeguangmanpingban_icon.webp",
+    "screenshots": [
+      "assets/images/jixieyeguangmanpingban/jixieyeguangmanpingban_1.webp",
+      "assets/images/jixieyeguangmanpingban/jixieyeguangmanpingban_2.webp"
+    ],
+    "addedTime": 1796892324247,
+    "updateTime": "2026-12-10",
+    "description": "大劳表盘，可以自定义表盘颜色，包括夜光模式，支持AOD息屏模式",
+    "category": "表盘美化",
+    "WFcategory": "模拟表盘",
+    "keywords": "",
+    "downloadUrl": "https://dl.wearstore.top/APK/%E6%9C%BA%E6%A2%B0%E5%A4%9C%E5%85%89%E6%BB%A1%E5%B1%8F%E7%89%881.0.8(Android13%2B).apk",
+    "developer": "其实不洒脱",
+    "historyVersion": []
   },
   {
     "id": 1323315513,
