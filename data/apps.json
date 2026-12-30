@@ -2188,10 +2188,10 @@
     "name": "MahiroBrowser",
     "package": "com.dudu.mahirobrowser",
     "_rawCode": 9,
-    "version": "1.1.3",
+    "version": "2.0.0",
     "code": 9,
-    "minSdk": 27,
-    "size": "146.95 MB",
+    "minSdk": 29,
+    "size": "101 MB",
     "icon": "assets/images/mahirobrowser/mahirobrowser_icon.webp",
     "screenshots": [
       "assets/images/mahirobrowser/mahirobrowser_1.webp",
@@ -2201,7 +2201,7 @@
     ],
     "addedTime": 1777017834091,
     "updateTime": "2026-05-26",
-    "description": "专为圆屏手表开发的独立内核浏览器\n由GeckoView强力驱动\n深入结合Compose Wear给您带来最佳的浏览体验",
+    "description": "MahiroBrowser全新升级！\n我们带来了以下新内容:\n独立 Chromium 内核：具备更佳的现代网页兼容性，支持多标签页切换、网页缩放、手机/桌面 UA 切换、页内查找、页面静音与文件下载管理。\n高效浏览与阅读工具：内置阅读模式、网页一键翻译、无图模式、快捷填充（QuickFill）及手机接力分享，方便在手表小屏上快速查资料、看文章与跨端流转。\n精细化站点与隐私控制：支持按站点管理权限、Cookie 与本地数据，自由切换常用搜索引擎，掌控每一项网站能力。\n捐赠用户专享功能：\n扩展与用户脚本：支持扩展管理并内置 GreasyFork 商店，在手表上直接安装与运行油猴脚本；\n网页视频嗅探与原生播放：自动识别页面视频资源，支持调用内置原生播放器并拖拽进度条观看；\n广告拦截：过滤常见网页广告，支持拦截统计与单站白名单放行；\n云端书签与浏览历史：支持账号同步书签与便捷查阅历史记录",
     "category": "系统工具",
     "keywords": [
       "浏览器",
@@ -2210,16 +2210,16 @@
       "shoubiao",
       "网页"
     ],
-    "downloadUrl": "https://dl.wearstore.top/APK/MahiroBrowser1.1.3(Android8.1%2B).apk",
+    "downloadUrl": "https://dl.wearstore.top/APK/MahiroBrowser2.0.0(Android10%2B).apk",
     "developer": "dudu",
     "historyVersion": [
       {
         "_rawCode": 8,
-        "version": "1.1.2",
+        "version": "1.1.3",
         "code": 8,
         "minSdk": 27,
         "size": "144.46 MB",
-        "downloadUrl": "https://dl.wearstore.top/APK/MahiroBrowser1.1.2(Android8.1%2B).apk"
+        "downloadUrl": "https://dl.wearstore.top/APK/MahiroBrowser1.1.3(Android8.1%2B).apk"
       }
     ]
   },
@@ -3095,11 +3095,11 @@
     "id": 2237173980,
     "name": "万文管理（公测版）",
     "package": "com.dudu.omnifiles",
-    "_rawCode": 4,
-    "version": "1.0.4",
-    "code": 4,
+    "_rawCode": 6,
+    "version": "1.0.6",
+    "code": 6,
     "minSdk": 26,
-    "size": "11.31 MB",
+    "size": "3.36 MB",
     "icon": "assets/images/omnifiles/omnifiles_icon.webp",
     "screenshots": [
       "assets/images/omnifiles/omnifiles_1.webp",
@@ -3107,7 +3107,7 @@
       "assets/images/omnifiles/omnifiles_3.webp"
     ],
     "addedTime": 1796829831676,
-    "updateTime": "2026-12-09",
+    "updateTime": "2026-12-30",
     "description": "欢迎加入「万文管理 冬雪」群组，来实时跟随更新：623766175\n这是一款专门精心针对于 Android 手表而设计的文件浏览器，界面精美且功能强大的同时，简单易上手而高效率。\n支持直接浏览设备本地目录，也可按文件类别管理文件，管理并导出设备上的软件。你还能通过「收藏」功能整理喜爱的资源，在这里一站式浏览、播放文件。\n支持通过「万文传输」「Flix 快传」「LocalSend」和「微信文件传输助手（实验性）」互传文件。\n新的「万文管理」在（测试版）期间完全免费开放使用，可觉得好用后再进行支持。请开发者喝一杯咖啡（9.90¥），即可买断「万系许可证」。\n新的「万文管理」仍有大量内容将会陆续实装，敬请期待。",
     "category": "系统工具",
     "keywords": [
@@ -3118,9 +3118,18 @@
       "Flix快传",
       "万系许可证"
     ],
-    "downloadUrl": "https://dl.wearstore.top/APK/OmniFiles1.0.4(Android8%2B).apk",
+    "downloadUrl": "https://dl.wearstore.top/APK/OmniFiles1.0.6(Android8%2B).apk",
     "developer": "TheFileCompanyWorks",
-    "historyVersion": []
+    "historyVersion": [
+      {
+        "_rawCode": 4,
+        "version": "1.0.4",
+        "code": 4,
+        "minSdk": 26,
+        "size": "11.31 MB",
+        "downloadUrl": "https://dl.wearstore.top/APK/OmniFiles1.0.4(Android8%2B).apk"
+      }
+    ]
   },
   {
     "id": 2017557869,
@@ -3604,6 +3613,36 @@
       2388747650
     ],
     "modAuthor": "ailife8881"
+  },
+  {
+    "id": 1240108505,
+    "name": "QQ音乐jx",
+    "package": "com.tencent.qqmusicwatch",
+    "_rawCode": 20103,
+    "version": "2.1.3",
+    "code": 20103,
+    "minSdk": 23,
+    "size": "9.01 MB",
+    "icon": "assets/images/qqyinlejx/qqyinlejx_icon.webp",
+    "screenshots": [
+      "assets/images/qqyinlejx/qqyinlejx_1.webp",
+      "assets/images/qqyinlejx/qqyinlejx_2.webp",
+      "assets/images/qqyinlejx/qqyinlejx_3.webp",
+      "assets/images/qqyinlejx/qqyinlejx_4.webp"
+    ],
+    "addedTime": 1798642484646,
+    "updateTime": "2026-12-30",
+    "description": "QQ音乐手表版，提供海量精品音乐和无损曲库，支持个性化推荐，界面简洁时尚、操作流畅便捷，适合作为智能手表上的音乐伴侣。",
+    "category": "影音娱乐",
+    "keywords": [
+      "无损音乐",
+      "海量曲库",
+      "个性化推荐",
+      "音乐播放"
+    ],
+    "downloadUrl": "https://dl.wearstore.top/APK/QQ%E9%9F%B3%E4%B9%90jx2.1.3(Android6%2B).apk",
+    "developer": "腾讯音乐娱乐（深圳）有限公司",
+    "historyVersion": []
   },
   {
     "id": 1353171536,
@@ -8173,11 +8212,11 @@
     "id": 887999430,
     "name": "咪咕音乐儿童手表版",
     "package": "com.fzbosun.watch.migumusic",
-    "_rawCode": 355,
-    "version": "3.5.5",
-    "code": 355,
+    "_rawCode": 1016,
+    "version": "10.1.6",
+    "code": 1016,
     "minSdk": 19,
-    "size": "5.70 MB",
+    "size": "6.97 MB",
     "icon": "assets/images/miguyinleertongshoubiaoban/miguyinleertongshoubiaoban_icon.webp",
     "screenshots": [
       "assets/images/miguyinleertongshoubiaoban/miguyinleertongshoubiaoban_1.webp",
@@ -8187,7 +8226,7 @@
       "assets/images/miguyinleertongshoubiaoban/miguyinleertongshoubiaoban_5.webp"
     ],
     "addedTime": 1796829867876,
-    "updateTime": "2026-12-09",
+    "updateTime": "2026-12-30",
     "description": "咪咕音乐手表版，主打腕上好歌、无限畅听。支持收藏歌曲与歌单、创建专属歌单、每日个性化推荐、场景歌单广场、热门排行榜、正版曲库，以及语音搜索和手动搜索，方便在智能手表上随时发现和播放音乐。",
     "category": "影音娱乐",
     "keywords": [
@@ -8197,9 +8236,18 @@
       "排行榜",
       "正版曲库"
     ],
-    "downloadUrl": "https://dl.wearstore.top/APK/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90%203.5.5%20(Android%204.4%20%2B).apk",
+    "downloadUrl": "https://dl.wearstore.top/APK/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%9010.1.6(Android4.4%2B).apk",
     "developer": "咪咕音乐有限公司",
-    "historyVersion": []
+    "historyVersion": [
+      {
+        "_rawCode": 355,
+        "version": "3.5.5",
+        "code": 355,
+        "minSdk": 19,
+        "size": "5.70 MB",
+        "downloadUrl": "https://dl.wearstore.top/APK/%E5%92%AA%E5%92%95%E9%9F%B3%E4%B9%90%203.5.5%20(Android%204.4%20%2B).apk"
+      }
+    ]
   },
   {
     "id": 2245542456,
